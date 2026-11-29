@@ -7,6 +7,7 @@
 void free_list(list_t *head)
 {
 	list_t *s;
+
 	if (head == NULL)
 		return;
 	while (head)

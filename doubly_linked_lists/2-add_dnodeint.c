@@ -2,8 +2,8 @@
 
 /**
  * add_dnodeint - adds a new node at the beginning of a dlistint_t list.
- * @head: pointer of nodes.
- * @n:
+ * @head: pointer to the head of the list
+ * @n: integer to store in the new node
  *
  * Return: the address of the new element, or NULL if it failed
  */

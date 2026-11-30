@@ -11,15 +11,20 @@ dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index)
 {
 	unsigned int y = 0;
 
-	if (!head)
-		return (NULL);
 
 	while (y != index)
 	{
-		head = head->next;
-		y++;
+		if (!head)
+			return (NULL);
+		else
+		{
+			head = head->next;
+			y++;
+		}
 	}
-	return (head);
+
 	if (y == '\0')
 		return (NULL);
+
+	return (head);
 }

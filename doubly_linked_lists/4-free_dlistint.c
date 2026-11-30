@@ -13,7 +13,7 @@ void free_dlistint(dlistint_t *head)
 	while (head)
 	{
 		s = head->next;
-		free(head->next);
+		free(head);
 		head = s;
 	}
 }

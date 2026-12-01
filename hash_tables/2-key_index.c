@@ -1,11 +1,11 @@
 #include "hash_tables.h"
 
 /**
- * key_index -
- * @key:
- * @size:
+ * key_index - that gives you the index of a key.
+ * @key: is the key that returns the value of the called function.
+ * @size: Size of the array of the hash table.
  *
- * Return: hash value
+ * Return: the index stored in the array of the hash table.
  */
 unsigned long int key_index(const unsigned char *key, unsigned long int size)
 {

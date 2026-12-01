@@ -4,7 +4,7 @@
  * hash_table_create - function that creates a hash table.
  * @size: size of table.
  *
- * Return: Returns a pointer to the newly created hash table. 
+ * Return: Returns a pointer to the newly created hash table.
  * If something went wrong, return NULL.
  */
 hash_table_t *hash_table_create(unsigned long int size)

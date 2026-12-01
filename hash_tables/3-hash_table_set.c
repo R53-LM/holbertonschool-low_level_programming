@@ -21,5 +21,6 @@ int hash_table_set(hash_table_t *ht, const char *key, const char *value)
 	if (key[0] == '\0' && value[0] == '\0')
 		return (0)
 
+	cpy = key_index(key, size);
 
 

@@ -8,11 +8,37 @@
  *
  * Return: address of the new node, or NULL if it fails
  */
-dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
+int delete_dnodeint_at_index(dlistint_t **head, unsigned int index)
 {
 
-if (idx == 0)
-    return 0 ou -1
+unsigned int compteur = 0;
+dlistint_t *current;
 
-if (h == NULL)
-    return 
+	if (head == NULL)
+		return (-1);
+	if (*head == NULL)
+		return (-1);
+	current = *head;
+	while (current != NULL && compteur < index)
+	{
+	current = current->next;
+	compteur++;
+	}
+	if (current == NULL)
+		return (-1);
+	if (index == 0)
+	{
+		*head = current->next;
+		if (*head != NULL)
+			(*head)->prev = NULL;
+		free(current);
+		return (1);
+	}
+	if (current->next != NULL)
+	{
+		current->next->prev = current->prev;
+		current->prev->next = current->next;
+	}
+	free(current);
+	return (1);
+}

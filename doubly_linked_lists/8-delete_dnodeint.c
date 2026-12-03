@@ -1,12 +1,11 @@
 #include "lists.h"
 
 /**
- * insert_dnodeint_at_index - inserts a node at a given index
- * @h: pointer to the head of the list
- * @idx: index where the new node should be inserted
- * @n: value to store in the new node
+ * delete_dnodeint_at_index - deletes a node at a given index
+ * @head: pointer to the head of the list
+ * @index: index of the node to delete
  *
- * Return: address of the new node, or NULL if it fails
+ * Return: 1 if successful, -1 if it fails
  */
 int delete_dnodeint_at_index(dlistint_t **head, unsigned int index)
 {
